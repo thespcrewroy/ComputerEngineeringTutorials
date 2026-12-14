@@ -17,6 +17,8 @@
     - **[SolidWorks](https://help.solidworks.com/)**: Dassault's 3D CAD software for mechanical part and assembly design
 
 ## Scientific Computing
+- **GPU Computing**
+    - **[CoreWeave](https://docs.coreweave.com/)**: GPU cloud for training and serving AI models on NVIDIA clusters
 - **Symbolic Computing**
     - **[Maple](https://www.maplesoft.com/products/maple/)**: symbolic and numeric computing environment and multi-paradigm programming language
 
